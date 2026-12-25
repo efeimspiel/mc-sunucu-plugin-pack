@@ -42,3 +42,7 @@ bash testler/guncelle_test.sh
 ## Lisans
 
 GNU GPL v3. Ayrıntı: `LICENSE`
+
+## Teşekkür
+
+Claude olmadan Efe bunu yapamazdı.
