@@ -11,6 +11,18 @@ Paper 26.3 sunucusu için üç eklenti ve yedek sistemi. Java ve Bedrock (Geyser
 | `kurulum-sablon.sh` | Kurulum betiği (sunucuda derler ve kurar) |
 | `guncelle.sh` | Sunucuda `guncelle` komutu: bu depodaki en son sürümü kurar |
 
+## İndir ve kur
+
+Hazır eklenti dosyaları (Paper 26.3, Java 25):
+
+- [CayOcagi.jar](https://github.com/efeimspiel/mc-sunucu-plugin-pack/releases/latest/download/CayOcagi.jar)
+- [PolisKelepce.jar](https://github.com/efeimspiel/mc-sunucu-plugin-pack/releases/latest/download/PolisKelepce.jar)
+- [Bekci.jar](https://github.com/efeimspiel/mc-sunucu-plugin-pack/releases/latest/download/Bekci.jar)
+
+İstediğini sunucunun `plugins` klasörüne koy ve sunucuyu yeniden başlat. Her eklenti tek başına da çalışır. Bekçi ilk açılışta SQLite kütüphanesini indirir, o sırada internet gerekir.
+
+Eski sürümler: [Releases](https://github.com/efeimspiel/mc-sunucu-plugin-pack/releases)
+
 ## Sunucuda güncelleme
 
 ```
